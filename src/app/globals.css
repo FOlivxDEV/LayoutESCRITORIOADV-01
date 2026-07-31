@@ -182,11 +182,17 @@ main > section:last-child .btn { color: #241d26 !important; border-color: rgba(6
 #conteudos .grid { gap: clamp(1.5rem, 3vw, 3rem); }
 #conteudos .card { padding: clamp(1.5rem, 2.5vw, 2.25rem); }
 #contato > .container > .max-w-3xl { max-width: 42rem; }
+#contato form,
+#contato form .grid,
+#contato form label,
+#contato form input,
+#contato form select,
+#contato form textarea { min-width: 0; max-width: 100%; }
 
 @media (min-width: 1024px) {
   #inicio > .container > div { margin-left: clamp(0rem, 2vw, 2rem); }
   #escritorio .grid { grid-template-columns: 1.12fr .88fr; }
-  #contato .grid { grid-template-columns: minmax(17rem, .65fr) minmax(34rem, 1.35fr); column-gap: clamp(3rem, 7vw, 7rem); }
+  #contato > .container > .grid { grid-template-columns: minmax(17rem, .65fr) minmax(34rem, 1.35fr); column-gap: clamp(3rem, 7vw, 7rem); }
 }
 
 @media (max-width: 767px) {
